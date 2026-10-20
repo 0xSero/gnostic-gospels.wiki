@@ -1,5 +1,3 @@
-# Sources
-
 Every text in this set was taken from a translation published openly online. Nothing was retranslated, abridged, or reconstructed here. The table gives the translator and the exact page each text was read from.
 
 | Text | Translator | Source | Status |

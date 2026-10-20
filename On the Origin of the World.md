@@ -1,5 +1,3 @@
-# On the Origin of the World
-
 *Translated by Hans-Gebhard Bethge and Bentley Layton*
 
 On the Origin of the World is the longest treatise in Nag Hammadi Codex II and has no ancient title - it is named from its opening words. It offers a full cosmology: the emanation of the immortal beings, the birth of the demiurge from a shadow, the making of the seven heavens and of humanity, and a long excursus on the origin of death. It overlaps at points with the Hypostasis of the Archons and with the Apocryphon of John, but follows its own course. The text is continuous, with no chapter divisions in the manuscript.

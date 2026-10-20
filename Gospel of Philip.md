@@ -1,5 +1,3 @@
-# The Gospel of Philip
-
 *Translated by Wesley W. Isenberg*
 
 The Gospel of Philip is a collection without a plot: short units of teaching on names, light, resurrection and above all on ritual - baptism, anointing, eucharist and the bridal chamber. It survives only in Nag Hammadi Codex II, 3, copied in the fourth century, and its Greek original is lost; the author is unknown and was probably a Valentinian Christian. The sayings are numbered consecutively as they are divided in this translation, which gives 100 numbered units. Some editions divide the same text into 127, so a cross-reference may differ by one or two numbers.

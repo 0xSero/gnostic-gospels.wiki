@@ -1,5 +1,3 @@
-# The Apocryphon of John
-
 *Translated by Michael Waldstein and Frederik Wisse (long recension)*
 
 The Apocryphon of John is the central surviving statement of what scholars call Sethian thought, and it exists in two forms; this is the long recension, preserved in Nag Hammadi Codices II and IV, which expands the short one by roughly half. The frame is a dialogue: a Pharisee mocks John in the temple, the heavens open, and a revealing figure answers his questions about the highest God, the origin of the powers, the making of Adam and the fate of the soul. Section numbers below follow the system proposed by Karen King.

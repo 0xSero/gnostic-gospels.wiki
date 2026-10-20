@@ -1,5 +1,3 @@
-# The Gospel of the Egyptians
-
 *Translated by Alexander Bohlig and Frederik Wisse*
 
 The Gospel of the Egyptians - the text also calls itself the Holy Book of the Great Invisible Spirit - is not the Greek infancy gospel of the same name. It is a Sethian revelation in three descending revelations, recited in liturgical style with strings of vowels and repeated doxologies, and it is the longest and most formal of the Sethian works. It survives in two copies, Nag Hammadi Codices III, 2 and IV, 2, and was known in antiquity through quotations in the Refutation of All Heresies attributed to Hippolytus.

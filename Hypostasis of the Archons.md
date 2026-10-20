@@ -1,5 +1,3 @@
-# The Hypostasis of the Archons
-
 *Translated by Bentley Layton*
 
 The Hypostasis of the Archons - 'the reality of the rulers' - retells the opening chapters of Genesis from the side of the powers who made the world. It runs from the creator's boast 'It is I who am God' through the rape of Eve by the rulers, the birth of Norea, and the coming of the deliverer Eleleth, who explains the origin and the limit of the authorities' power. It survives only in Nag Hammadi Codex II, 4, and the frame is a letter to someone who asked about the rulers. The text has no internal numbering, and none has been added.

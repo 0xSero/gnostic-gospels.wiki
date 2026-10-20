@@ -1,5 +1,3 @@
-# The Gospel of Thomas
-
 *Translated by Thomas O. Lambdin*
 
 The Gospel of Thomas is not a narrative but a collection: 114 sayings attributed to Jesus, with no birth story, no miracles and no passion. The complete Coptic version survives in a Nag Hammadi codex found in 1945; three Greek fragments of the same collection, from about 200 CE, were already known from Oxyrhynchus. Scholars usually date the underlying collection to the second century. Sayings are numbered 1-114 in the standard convention, which this edition follows.

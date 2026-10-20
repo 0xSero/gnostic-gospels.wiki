@@ -1,5 +1,3 @@
-# The Dialogue of the Savior
-
 *Translated by Stephen Emmel*
 
 The Dialogue of the Savior is a revelation dialogue in which Jesus answers questions from Matthew, Judas and Mary, and in the second half leads the disciples through a prayer and a vision on a mountain. It survives only in Nag Hammadi Codex III, 5, and its beginning is damaged; the work is usually dated to the second century and shows points of contact with the Gospel of Thomas. Bracketed gaps mark places where the manuscript is broken or illegible, and every one of them is kept as it stands in the source.

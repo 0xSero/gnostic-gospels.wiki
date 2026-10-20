@@ -1,5 +1,3 @@
-# The Thunder, Perfect Mind
-
 *Translated by George W. MacRae*
 
 The Thunder, Perfect Mind is a revelation speech without a frame: no narrator introduces it, no disciple asks questions, and the speaker is never named. The voice is female, calling itself thunder and perfect mind, and it speaks almost entirely in paradoxes - 'I am the whore and the holy one', 'I am knowledge and ignorance'. It survives only in Nag Hammadi Codex VI, 2, in a Coptic translation of a Greek original. The line and stanza divisions of the source are kept below.

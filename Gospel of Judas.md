@@ -1,5 +1,3 @@
-# The Gospel of Judas
-
 *Translated by Mark M. Mattison (public domain)*
 
 The Gospel of Judas is a secret account of a conversation between Jesus and Judas Iscariot before Passover, in which Judas is asked to hand Jesus over and is told the other disciples will curse him. It came to light in the 1970s as a papyrus book, Codex Tchacos, said to have been found near El Minya in Egypt; it circulated on the antiquities market, suffered badly, and was published in 2006. The work is usually dated to the second century, and Irenaeus knew a gospel under this name. Manuscript page numbers 33-58 are marked below, and gaps are shown in brackets.

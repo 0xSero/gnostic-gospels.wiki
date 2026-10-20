@@ -1,5 +1,3 @@
-# The Gospel of Mary
-
 *Translated by Mark M. Mattison (public domain)*
 
 The Gospel of Mary survives in a single Coptic papyrus, Berlin Codex 8502, copied in the fifth century; two small Greek fragments also exist. Pages 1-6 and 11-14 of the manuscript are lost, so the text begins mid-argument and breaks off in the middle of Mary's vision. What remains has two halves: a dialogue in which the Savior answers questions about sin and matter, and a second scene in which Mary recounts a vision and is challenged by Peter and Andrew. Manuscript page numbers are marked below, and the two gaps are noted where they fall.

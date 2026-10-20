@@ -1,5 +1,3 @@
-# The Gospel of Truth
-
 *Translated by Harold W. Attridge and George W. MacRae*
 
 The Gospel of Truth is a homily rather than a gospel. It has no narrative, no sayings collection and no named author; it is a sustained meditation on error, forgetfulness and the Father's self-revelation, written in a rhythmic prose. The text survives in Nag Hammadi Codex I and, in fragmentary form, in Codex XII, and Irenaeus described a work of this name used by Valentinian Christians around 180. It has no chapter or verse divisions, so none are imposed here.
